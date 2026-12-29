@@ -2,7 +2,7 @@
 
 I'm a Computer Science undergraduate at Thapar University. I build **search, retrieval and matching systems** end to end, mostly in Python, SQL and TypeScript. My live search engine ranks nearly 4 million crossword clues on an edge database, and I measure results instead of eyeballing them.
 
-**[Portfolio](https://praterr.github.io)** · **[Email](mailto:pchadha1_be23@thapar.edu)** · **[LinkedIn](https://www.linkedin.com/in/prateek-singh-chadha)** · **[Try Pratclue ↗](https://pratclue.npc7036.workers.dev)**
+**[Portfolio](https://praterr.github.io)** · **[Email](mailto:prateeksingh02005@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/prateek-singh-chadha)** · **[Try Pratclue ↗](https://pratclue.npc7036.workers.dev)**
 
 ---
 
