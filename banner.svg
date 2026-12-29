@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Prateek Singh Chadha. Search, retrieval and matching systems.">
+  <defs>
+    <pattern id="xw" width="105" height="16" patternUnits="userSpaceOnUse">
+      <rect width="105" height="16" fill="#14171f"/>
+      <rect x="15" y="1" width="14" height="14" fill="#fbf8f2"/>
+      <rect x="30" y="1" width="14" height="14" fill="#fbf8f2"/>
+      <rect x="45" y="1" width="14" height="14" fill="#f5b324"/>
+      <rect x="60" y="1" width="14" height="14" fill="#fbf8f2"/>
+      <rect x="90" y="1" width="14" height="14" fill="#fbf8f2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="#f6f1e7"/>
+  <rect width="1200" height="16" fill="url(#xw)"/>
+  <text x="56" y="138" font-family="Anton, Impact, 'Haettenschweiler', 'Arial Narrow Bold', sans-serif" font-size="92" fill="#14171f" letter-spacing="1">PRATEEK <tspan fill="#2f3fb0">SINGH CHADHA</tspan></text>
+  <text x="58" y="188" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="26" fill="#3b4050">I build search, retrieval and matching systems end to end.</text>
+  <line x1="56" y1="222" x2="1144" y2="222" stroke="#14171f" stroke-width="1"/>
+  <line x1="56" y1="226" x2="1144" y2="226" stroke="#14171f" stroke-width="1"/>
+  <g font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="15" fill="#14171f">
+    <text x="58" y="258"><tspan fill="#6b6f7b">B.TECH CSE</tspan>  THAPAR UNIVERSITY</text>
+    <text x="400" y="258"><tspan fill="#6b6f7b">CGPA</tspan>  8.1</text>
+    <text x="540" y="258"><tspan fill="#6b6f7b">GRADUATING</tspan>  JUNE 2027</text>
+    <text x="780" y="258"><tspan fill="#6b6f7b">BASED</tspan>  CHANDIGARH, INDIA</text>
+  </g>
+  <g transform="translate(1000 112)">
+    <rect x="0" y="-62" width="30" height="30" fill="#fff" stroke="#14171f" stroke-width="2"/>
+    <rect x="34" y="-62" width="30" height="30" fill="#f5b324" stroke="#14171f" stroke-width="2"/>
+    <rect x="68" y="-62" width="30" height="30" fill="#fff" stroke="#14171f" stroke-width="2"/>
+    <rect x="102" y="-62" width="30" height="30" fill="#fff" stroke="#14171f" stroke-width="2"/>
+    <g font-family="'IBM Plex Mono', Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#14171f" text-anchor="middle">
+      <text x="15" y="-40">C</text><text x="49" y="-40">L</text><text x="83" y="-40">U</text><text x="117" y="-40">E</text>
+    </g>
+  </g>
+</svg>
